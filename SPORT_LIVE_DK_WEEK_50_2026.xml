@@ -561,7 +561,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>00:25</StartTime>
+    <StartTime>00:15</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -574,7 +574,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>02:00</StartTime>
+    <StartTime>01:50</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -587,7 +587,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>06:55</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -600,7 +600,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>07:35</StartTime>
+    <StartTime>07:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -613,7 +613,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>08:40</StartTime>
+    <StartTime>08:35</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Pokalfinale for herrer</Title>
     <EpisodeTitle>Randers Cimbria-Team FOG Næstved</EpisodeTitle>
@@ -626,7 +626,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>11:15</StartTime>
+    <StartTime>11:10</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -639,7 +639,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>13:15</StartTime>
+    <StartTime>13:10</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -652,7 +652,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>15:30</StartTime>
+    <StartTime>15:25</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>EM-kvalifikation for kvinder</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -665,7 +665,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>17:45</StartTime>
+    <StartTime>17:40</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -769,7 +769,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:00</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Como-Cremonese</EpisodeTitle>
@@ -782,7 +782,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>09:10</StartTime>
+    <StartTime>09:00</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Juventus-Sassuolo</EpisodeTitle>
@@ -795,7 +795,20 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>11:20</StartTime>
+    <StartTime>11:00</StartTime>
+    <PrimaryGenre>Padel</PrimaryGenre>
+    <Title>Fodboldspillernes DM</Title>
+    <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14718-4780f6a2-31f7-49b1-b9c7-2968e5e770fa.jpg?temp_url_sig=9f8268d15eb677899b42cb0288f686c0566e2842&amp;temp_url_expires=4946706245</StillSceneUrl>
+    <ShortDescription>Danmarksmesterskabet i padel for tidligere fodboldspillere.</ShortDescription>
+    <LongDescription>Vejle Padelcenter dannede d. 6. oktober rammen om tredje udgave af Fodboldspillernes DM i Padel, hvor tidligere professionelle spillere, som har lagt støvlerne på hylden, greb padelketsjerne til fordel for Børnecancerfonden. Reporter: Thomas Sønnichsen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>11/12/2026</Date>
+    <StartTime>11:40</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -808,7 +821,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>12:25</StartTime>
+    <StartTime>12:40</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Team FOG Næstved-Horsens IC</EpisodeTitle>
@@ -821,7 +834,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>14:45</StartTime>
+    <StartTime>15:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>EM-kvalifikation for kvinder</Title>
     <EpisodeTitle>Danmark-Tyskland</EpisodeTitle>
@@ -834,7 +847,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>16:55</StartTime>
+    <StartTime>17:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -847,7 +860,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>17:35</StartTime>
+    <StartTime>17:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -860,7 +873,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>18:40</StartTime>
+    <StartTime>18:55</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>United States Smash</Title>
     <EpisodeTitle>Anders Lind-Wang Chuqin</EpisodeTitle>
@@ -873,7 +886,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>19:30</StartTime>
+    <StartTime>19:50</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -886,7 +899,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>20:10</StartTime>
+    <StartTime>20:30</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -899,7 +912,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>22:25</StartTime>
+    <StartTime>22:45</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Danish Fight Night</Title>
     <EpisodeTitle>Professionelt boksestævne</EpisodeTitle>
@@ -912,7 +925,7 @@
   </Event>
   <Event>
     <Date>12/12/2026</Date>
-    <StartTime>01:30</StartTime>
+    <StartTime>01:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -925,7 +938,7 @@
   </Event>
   <Event>
     <Date>12/12/2026</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:25</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1354,7 +1367,7 @@
   </Event>
   <Event>
     <Date>14/12/2026</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>01:55</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
