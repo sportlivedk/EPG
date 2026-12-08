@@ -1032,6 +1032,19 @@
     <StartTime>13:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Live</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem hollandske Tallon Griekspoor (Dutch Dynamite) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>12/12/2026</Date>
+    <StartTime>15:00</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -1039,19 +1052,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>12/12/2026</Date>
-    <StartTime>15:00</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Stefanos Tsitsipas-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Live</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem græske Stefanos Tsitsipas (El Greco) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>12/12/2026</Date>
