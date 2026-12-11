@@ -54,7 +54,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>11:30</StartTime>
+    <StartTime>11:35</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>CUPRA FIP Tour</Title>
     <EpisodeTitle>FIP Bronze Copenhagen, indledende runde</EpisodeTitle>
@@ -80,7 +80,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>18:20</StartTime>
+    <StartTime>18:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -106,7 +106,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>23:30</StartTime>
+    <StartTime>23:35</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -119,7 +119,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>00:05</StartTime>
+    <StartTime>00:10</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -132,7 +132,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>02:15</StartTime>
+    <StartTime>02:20</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -142,19 +142,6 @@
     <StillSceneUrl/>
     <ShortDescription/>
     <LongDescription/>
-  </Event>
-  <Event>
-    <Date>22/12/2026</Date>
-    <StartTime>06:50</StartTime>
-    <PrimaryGenre>Squash</PrimaryGenre>
-    <Title>Senior Grand Prix 3</Title>
-    <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14838-e89fc997-ab75-4c13-95c3-e0c37c065a51.jpg?temp_url_sig=95e3cd77580eb693e249da81e227a9f095232bbd&amp;temp_url_expires=4949044800</StillSceneUrl>
-    <ShortDescription>Reportage fra sæsonens tredje Senior Grand Prix-turnering.</ShortDescription>
-    <LongDescription>Vi var med, da årets tredje Senior Grand Prix blev afviklet d. 7. november hos Herlev/Hjorten Squash i Skinderskovhallen, hvor nogle af Danmarks bedste squashspillere kæmpede om DM-point. Reporter: Jørn Husum.</LongDescription>
   </Event>
   <Event>
     <Date>22/12/2026</Date>
@@ -171,7 +158,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>08:05</StartTime>
+    <StartTime>08:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -197,7 +184,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>11:05</StartTime>
+    <StartTime>11:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -210,7 +197,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>13:05</StartTime>
+    <StartTime>13:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -418,7 +405,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>15:05</StartTime>
+    <StartTime>15:10</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -431,7 +418,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>15:45</StartTime>
+    <StartTime>15:50</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -453,11 +440,11 @@
     <Status>Live</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
     <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og TBA.</LongDescription>
+    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>20:30</StartTime>
+    <StartTime>20:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -470,7 +457,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>21:00</StartTime>
+    <StartTime>21:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -509,7 +496,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>22:50</StartTime>
+    <StartTime>22:55</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -535,7 +522,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>00:30</StartTime>
+    <StartTime>00:35</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -587,7 +574,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -600,7 +587,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>07:50</StartTime>
+    <StartTime>07:45</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -613,7 +600,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>09:30</StartTime>
+    <StartTime>09:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Placeringskamp</EpisodeTitle>
@@ -626,7 +613,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>10:35</StartTime>
+    <StartTime>10:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Placeringskamp</EpisodeTitle>
@@ -639,7 +626,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>11:35</StartTime>
+    <StartTime>11:30</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -652,7 +639,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>12:15</StartTime>
+    <StartTime>12:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -661,11 +648,11 @@
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
     <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og TBA.</LongDescription>
+    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>14:35</StartTime>
+    <StartTime>14:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -821,7 +808,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>07:20</StartTime>
+    <StartTime>07:15</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>CUPRA FIP Tour</Title>
     <EpisodeTitle>FIP Bronze Copenhagen, finaler</EpisodeTitle>
@@ -834,7 +821,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>12:40</StartTime>
+    <StartTime>12:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Semifinale</EpisodeTitle>
@@ -847,7 +834,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>13:40</StartTime>
+    <StartTime>13:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Semifinale</EpisodeTitle>
@@ -860,7 +847,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>14:40</StartTime>
+    <StartTime>14:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Finale</EpisodeTitle>
@@ -873,7 +860,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>15:40</StartTime>
+    <StartTime>15:35</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -912,7 +899,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>19:00</StartTime>
+    <StartTime>18:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -925,7 +912,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>20:00</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -934,7 +921,7 @@
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
     <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og TBA.</LongDescription>
+    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
   </Event>
   <Event>
     <Date>25/12/2026</Date>
@@ -1016,7 +1003,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>12:05</StartTime>
+    <StartTime>12:10</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
@@ -1064,11 +1051,11 @@
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
     <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og TBA.</LongDescription>
+    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>16:10</StartTime>
+    <StartTime>16:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1081,20 +1068,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>16:50</StartTime>
-    <PrimaryGenre>Squash</PrimaryGenre>
-    <Title>Senior Grand Prix 3</Title>
-    <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14838-e89fc997-ab75-4c13-95c3-e0c37c065a51.jpg?temp_url_sig=95e3cd77580eb693e249da81e227a9f095232bbd&amp;temp_url_expires=4949044800</StillSceneUrl>
-    <ShortDescription>Reportage fra sæsonens tredje Senior Grand Prix-turnering.</ShortDescription>
-    <LongDescription>Vi var med, da årets tredje Senior Grand Prix blev afviklet d. 7. november hos Herlev/Hjorten Squash i Skinderskovhallen, hvor nogle af Danmarks bedste squashspillere kæmpede om DM-point. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>26/12/2026</Date>
-    <StartTime>17:30</StartTime>
+    <StartTime>16:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -1107,7 +1081,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>18:30</StartTime>
+    <StartTime>17:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Semifinale</EpisodeTitle>
@@ -1120,7 +1094,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>19:30</StartTime>
+    <StartTime>18:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Semifinale</EpisodeTitle>
@@ -1133,7 +1107,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>20:30</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Finale</EpisodeTitle>
@@ -1146,7 +1120,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>21:30</StartTime>
+    <StartTime>20:55</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>MVPW 05 - Johnson vs. Thorslund</Title>
     <EpisodeTitle>VM-titelstævne fra Orlando i Florida</EpisodeTitle>
@@ -1159,7 +1133,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>00:35</StartTime>
+    <StartTime>00:00</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Italien-Danmark</EpisodeTitle>
@@ -1172,7 +1146,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>02:40</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1185,7 +1159,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>Elitedivisionen</Title>
     <EpisodeTitle>KB Tennis-Gentofte (m)</EpisodeTitle>
@@ -1198,7 +1172,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>10:55</StartTime>
+    <StartTime>10:50</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -1211,7 +1185,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>11:30</StartTime>
+    <StartTime>11:25</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -1237,7 +1211,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>12:40</StartTime>
+    <StartTime>12:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -1250,7 +1224,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>13:10</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -1298,7 +1272,7 @@
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
     <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og TBA.</LongDescription>
+    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
   </Event>
   <Event>
     <Date>27/12/2026</Date>
@@ -1380,7 +1354,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>01:45</StartTime>
+    <StartTime>01:50</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1393,7 +1367,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:25</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
