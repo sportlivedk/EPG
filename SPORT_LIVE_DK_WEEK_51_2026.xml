@@ -171,7 +171,7 @@
   </Event>
   <Event>
     <Date>14/12/2026</Date>
-    <StartTime>20:35</StartTime>
+    <StartTime>20:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
@@ -184,7 +184,7 @@
   </Event>
   <Event>
     <Date>14/12/2026</Date>
-    <StartTime>21:35</StartTime>
+    <StartTime>21:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -197,7 +197,7 @@
   </Event>
   <Event>
     <Date>14/12/2026</Date>
-    <StartTime>22:35</StartTime>
+    <StartTime>22:50</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -210,7 +210,7 @@
   </Event>
   <Event>
     <Date>14/12/2026</Date>
-    <StartTime>23:15</StartTime>
+    <StartTime>23:25</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Team FOG Næstved-Horsens IC</EpisodeTitle>
@@ -223,7 +223,7 @@
   </Event>
   <Event>
     <Date>15/12/2026</Date>
-    <StartTime>01:15</StartTime>
+    <StartTime>01:30</StartTime>
     <PrimaryGenre>Dans</PrimaryGenre>
     <Title>Cph Open</Title>
     <EpisodeTitle>DM-finaler i hip hop, battle og showdance</EpisodeTitle>
@@ -236,7 +236,7 @@
   </Event>
   <Event>
     <Date>15/12/2026</Date>
-    <StartTime>01:50</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -317,52 +317,52 @@
     <StartTime>12:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Placeringskamp</EpisodeTitle>
+    <EpisodeTitle>Tallon Griekspoor-Alexander Blockx</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den første af de to placeringskampe mellem taberne af lørdagens kvartfinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Placeringskamp ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Placeringskamp mellem hollandske Tallon Griekspoor og belgiske Alexander Blockx i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>15/12/2026</Date>
     <StartTime>13:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den første af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>15/12/2026</Date>
     <StartTime>14:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Holger Rune møder Brandon Nakashima fra USA i den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>15/12/2026</Date>
     <StartTime>15:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Placeringskamp</EpisodeTitle>
+    <EpisodeTitle>Andrey Rublev-Leo Borg</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den anden af de to placeringskampe mellem taberne af lørdagens kvartfinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Placeringskamp ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Placeringskamp mellem Andrey Rublev fra Rusland og svenske Leo Borg i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>15/12/2026</Date>
@@ -483,7 +483,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>07:05</StartTime>
+    <StartTime>06:50</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -496,7 +496,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>07:50</StartTime>
+    <StartTime>07:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
@@ -509,7 +509,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>08:50</StartTime>
+    <StartTime>08:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -522,7 +522,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>09:50</StartTime>
+    <StartTime>09:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
@@ -535,7 +535,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>10:50</StartTime>
+    <StartTime>11:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -548,7 +548,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>11:50</StartTime>
+    <StartTime>11:55</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -561,7 +561,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>12:20</StartTime>
+    <StartTime>12:25</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -587,7 +587,7 @@
   </Event>
   <Event>
     <Date>16/12/2026</Date>
-    <StartTime>15:10</StartTime>
+    <StartTime>15:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Lions de Genève</EpisodeTitle>
@@ -772,26 +772,26 @@
     <StartTime>17:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den første af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>17/12/2026</Date>
     <StartTime>18:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Holger Rune møder Brandon Nakashima fra USA i den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>17/12/2026</Date>
@@ -938,33 +938,33 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>14:45</StartTime>
+    <StartTime>14:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den første af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>15:45</StartTime>
+    <StartTime>15:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Holger Rune møder Brandon Nakashima fra USA i den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>16:45</StartTime>
+    <StartTime>16:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Finale</EpisodeTitle>
@@ -977,7 +977,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>17:45</StartTime>
+    <StartTime>17:40</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -990,7 +990,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>18:25</StartTime>
+    <StartTime>18:20</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -1003,7 +1003,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>19:05</StartTime>
+    <StartTime>19:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -1016,7 +1016,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>21:25</StartTime>
+    <StartTime>21:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1029,7 +1029,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>22:05</StartTime>
+    <StartTime>22:00</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Gala de Boxe record D'EOTTM</Title>
     <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
@@ -1042,7 +1042,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>22:55</StartTime>
+    <StartTime>22:50</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -1055,7 +1055,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>23:45</StartTime>
+    <StartTime>23:40</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1068,7 +1068,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>00:25</StartTime>
+    <StartTime>00:20</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -1081,7 +1081,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>02:35</StartTime>
+    <StartTime>02:30</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1302,7 +1302,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>08:05</StartTime>
+    <StartTime>08:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -1315,7 +1315,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>09:05</StartTime>
+    <StartTime>09:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
@@ -1328,7 +1328,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>10:05</StartTime>
+    <StartTime>10:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -1341,33 +1341,33 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>11:05</StartTime>
+    <StartTime>11:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den første af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>12:05</StartTime>
+    <StartTime>12:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Semifinale</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Holger Rune møder Brandon Nakashima fra USA i den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>13:05</StartTime>
+    <StartTime>13:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Finale</EpisodeTitle>
@@ -1380,7 +1380,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>14:05</StartTime>
+    <StartTime>14:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1393,7 +1393,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>14:45</StartTime>
+    <StartTime>15:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -1406,7 +1406,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -1419,7 +1419,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>15:55</StartTime>
+    <StartTime>16:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -1432,7 +1432,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>16:25</StartTime>
+    <StartTime>16:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -1445,7 +1445,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>17:05</StartTime>
+    <StartTime>17:25</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -1458,7 +1458,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>17:45</StartTime>
+    <StartTime>18:05</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1471,7 +1471,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>18:25</StartTime>
+    <StartTime>18:40</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -1484,7 +1484,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>19:05</StartTime>
+    <StartTime>19:20</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BC Copenhagen-BMS Herlev</EpisodeTitle>
@@ -1497,7 +1497,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>21:20</StartTime>
+    <StartTime>21:40</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -1509,8 +1509,8 @@
     <LongDescription>I den næstsidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af BC Prievidza fra Slovakiet. Kampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Mads Knudsen og Jens Jensen.</LongDescription>
   </Event>
   <Event>
-    <Date>20/12/2026</Date>
-    <StartTime>23:45</StartTime>
+    <Date>21/12/2026</Date>
+    <StartTime>00:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -1523,7 +1523,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:25</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
