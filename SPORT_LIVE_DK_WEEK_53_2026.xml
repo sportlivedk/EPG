@@ -626,7 +626,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
@@ -639,7 +639,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>08:05</StartTime>
+    <StartTime>08:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -678,7 +678,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>12:00</StartTime>
+    <StartTime>11:55</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -691,7 +691,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>14:25</StartTime>
+    <StartTime>14:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -704,7 +704,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>16:30</StartTime>
+    <StartTime>16:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -717,7 +717,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>17:15</StartTime>
+    <StartTime>16:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -730,7 +730,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>18:15</StartTime>
+    <StartTime>18:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -743,7 +743,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>20:40</StartTime>
+    <StartTime>20:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -756,7 +756,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>21:40</StartTime>
+    <StartTime>21:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Bakken Bears</EpisodeTitle>
@@ -768,8 +768,8 @@
     <LongDescription>Årets sidste tv-kamp fra Basketligaen er et ægte topbrag mellem Horsens IC og de forsvarende mestre fra Bakken Bears. Kampen spilles i Forum Horsens og kommenteres af Mads Knudsen og Simon Falden.</LongDescription>
   </Event>
   <Event>
-    <Date>02/01/2027</Date>
-    <StartTime>00:00</StartTime>
+    <Date>01/01/2027</Date>
+    <StartTime>23:25</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -779,6 +779,19 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-15177-101fdc36-9c74-4c3c-b734-aabe754530f3.jpg?temp_url_sig=db5f4bc53610bface4285d137fbef9fd0f836bb8&amp;temp_url_expires=4952059076</StillSceneUrl>
     <ShortDescription>Den traditionsrige Supercoppa Italiana fra San Siro i Milano.</ShortDescription>
     <LongDescription>Inter møder Lazio i den traditionsrige Supercoppa Italiana, som denne gang vender hjem til Italien og spilles på Inters ikoniske hjemmebane Stadio Giuseppe Meazza (San Siro) i Milano. Kommentator: Mads Knudsen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>02/01/2027</Date>
+    <StartTime>01:30</StartTime>
+    <PrimaryGenre>Padel</PrimaryGenre>
+    <Title>Fodboldspillernes DM</Title>
+    <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14718-7a75af47-d59b-442a-864b-ed5743793531.jpg?temp_url_sig=4e35a60a345f0fe93582e159107a558b3cee2b75&amp;temp_url_expires=4952745631</StillSceneUrl>
+    <ShortDescription>Danmarksmesterskabet i padel for tidligere fodboldspillere.</ShortDescription>
+    <LongDescription>Vejle Padelcenter dannede d. 6. oktober rammen om tredje udgave af Fodboldspillernes DM i Padel, hvor tidligere professionelle spillere, som har lagt støvlerne på hylden, greb padelketsjerne til fordel for Børnecancerfonden. Reporter: Thomas Sønnichsen.</LongDescription>
   </Event>
   <Event>
     <Date>02/01/2027</Date>
@@ -821,7 +834,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>09:05</StartTime>
+    <StartTime>08:55</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -834,7 +847,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>09:45</StartTime>
+    <StartTime>09:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -847,7 +860,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>10:45</StartTime>
+    <StartTime>10:35</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -860,7 +873,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>12:20</StartTime>
+    <StartTime>12:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Bakken Bears</EpisodeTitle>
@@ -873,7 +886,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>14:40</StartTime>
+    <StartTime>14:25</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -886,7 +899,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>15:20</StartTime>
+    <StartTime>15:00</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -899,7 +912,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>17:25</StartTime>
+    <StartTime>17:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -912,7 +925,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>18:05</StartTime>
+    <StartTime>17:45</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -925,7 +938,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>18:35</StartTime>
+    <StartTime>18:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -938,7 +951,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>19:10</StartTime>
+    <StartTime>18:50</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -951,7 +964,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>21:35</StartTime>
+    <StartTime>21:10</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Herlev Fight Night</Title>
     <EpisodeTitle>Dansk eliteboksestævne</EpisodeTitle>
@@ -961,6 +974,19 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14717-8007e65a-94b2-4d4c-9faf-b7e07f91f918.jpg?temp_url_sig=69ca4454b5d9d9823301a7c24c1602144b642aab&amp;temp_url_expires=4946703422</StillSceneUrl>
     <ShortDescription>Den 11. udgave af Herlev Fight Night i Herlev Hallen.</ShortDescription>
     <LongDescription>Herlev Boxing præsenterer den 11. udgave af Herlev Fight Night med boksning på højeste niveau. Aftenen byder på 14-16 kampe i olympisk eliteboksning med nogle af Danmarks og Nordens bedste boksere i ringen. Stævnet finder sted i Herlev Hallen og kommenteres af Peter Jørgensen og Ahmad El Ahmad.</LongDescription>
+  </Event>
+  <Event>
+    <Date>03/01/2027</Date>
+    <StartTime>01:25</StartTime>
+    <PrimaryGenre>Gokart</PrimaryGenre>
+    <Title>Dansk Gokart Cup</Title>
+    <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13219-de558a6a-db83-4f9c-a02e-45e787163556.jpg?temp_url_sig=3625a05ef8ce6ae5741a5964f22fe825e2bc19bd&amp;temp_url_expires=4930637961</StillSceneUrl>
+    <ShortDescription>Reportage fra årets DM-finale i indendørs gokart.</ShortDescription>
+    <LongDescription>Danmarks hurtigste gokartkørere kæmpede d. 1. november om DM-titlerne ved sæsonens sidste afdeling af Dansk Gokart Cup - danmarksmesterskaberne i indendørs gokart - som fandt sted hos Racehall København i Taastrup. Reporter: Jørn Husum.</LongDescription>
   </Event>
   <Event>
     <Date>03/01/2027</Date>
@@ -977,7 +1003,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:00</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -990,7 +1016,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>07:50</StartTime>
+    <StartTime>07:35</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -1003,7 +1029,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>09:55</StartTime>
+    <StartTime>09:40</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -1016,7 +1042,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>12:15</StartTime>
+    <StartTime>11:55</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -1029,7 +1055,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>12:55</StartTime>
+    <StartTime>12:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -1042,7 +1068,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>13:45</StartTime>
+    <StartTime>13:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -1055,7 +1081,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>15:05</StartTime>
+    <StartTime>14:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -1068,7 +1094,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>16:10</StartTime>
+    <StartTime>15:45</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -1081,7 +1107,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>18:40</StartTime>
+    <StartTime>18:10</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -1094,7 +1120,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>19:40</StartTime>
+    <StartTime>19:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -1107,7 +1133,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>20:10</StartTime>
+    <StartTime>19:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -1120,7 +1146,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>20:50</StartTime>
+    <StartTime>20:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -1133,7 +1159,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>21:30</StartTime>
+    <StartTime>20:55</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -1146,7 +1172,20 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>22:25</StartTime>
+    <StartTime>21:45</StartTime>
+    <PrimaryGenre>Boksning</PrimaryGenre>
+    <Title>Gala de Boxe record D'EOTTM</Title>
+    <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
+    <Season/>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14711-0275d412-3565-4ac4-9fd6-f5cb4a527934.jpg?temp_url_sig=df37f997493f525a289b77770f3b26372e16ad91&amp;temp_url_expires=4946615267</StillSceneUrl>
+    <ShortDescription>Dobbelt VM-titelkamp fra Quebec City i Canada.</ShortDescription>
+    <LongDescription>Oliver Zaren bokser sin karrieres største kamp, når han møder den cubanske IBF- og IBO-verdensmester i supermellemvægt Osleys Iglesias ved stævnet Gala de Boxe record D'EOTTM i Théâtre Capitole i Quebec, Canada. Kommentatorer: Thomas Sønnichsen og Oliver Møllenberg.</LongDescription>
+  </Event>
+  <Event>
+    <Date>03/01/2027</Date>
+    <StartTime>22:30</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -1159,7 +1198,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>23:00</StartTime>
+    <StartTime>23:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Bakken Bears</EpisodeTitle>

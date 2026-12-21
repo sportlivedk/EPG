@@ -2,7 +2,7 @@
 <EPG>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -41,7 +41,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>10:40</StartTime>
+    <StartTime>10:35</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
@@ -54,7 +54,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>11:15</StartTime>
+    <StartTime>11:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -67,7 +67,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>13:35</StartTime>
+    <StartTime>13:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -80,7 +80,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>14:35</StartTime>
+    <StartTime>14:20</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -93,7 +93,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -106,7 +106,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>17:15</StartTime>
+    <StartTime>16:55</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -119,7 +119,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>19:35</StartTime>
+    <StartTime>19:10</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Juventus-Sassuolo</EpisodeTitle>
@@ -132,7 +132,20 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>21:35</StartTime>
+    <StartTime>21:05</StartTime>
+    <PrimaryGenre>Padel</PrimaryGenre>
+    <Title>Fodboldspillernes DM</Title>
+    <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14718-7a75af47-d59b-442a-864b-ed5743793531.jpg?temp_url_sig=4e35a60a345f0fe93582e159107a558b3cee2b75&amp;temp_url_expires=4952745631</StillSceneUrl>
+    <ShortDescription>Danmarksmesterskabet i padel for tidligere fodboldspillere.</ShortDescription>
+    <LongDescription>Vejle Padelcenter dannede d. 6. oktober rammen om tredje udgave af Fodboldspillernes DM i Padel, hvor tidligere professionelle spillere, som har lagt støvlerne på hylden, greb padelketsjerne til fordel for Børnecancerfonden. Reporter: Thomas Sønnichsen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>11/01/2027</Date>
+    <StartTime>21:40</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Italien-Danmark</EpisodeTitle>
@@ -145,7 +158,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>23:35</StartTime>
+    <StartTime>23:40</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Frankrig-Polen</EpisodeTitle>
@@ -171,7 +184,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:20</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Kvartfinaler og finaler</EpisodeTitle>
@@ -184,7 +197,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>08:45</StartTime>
+    <StartTime>09:05</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Finaler fra Amsterdam</EpisodeTitle>
@@ -197,7 +210,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>11:15</StartTime>
+    <StartTime>11:35</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Swedish Rental Kart Championship</Title>
     <EpisodeTitle>Sæsonfinale 2026</EpisodeTitle>
@@ -210,7 +223,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>11:40</StartTime>
+    <StartTime>12:00</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -223,7 +236,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>12:15</StartTime>
+    <StartTime>12:30</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -236,7 +249,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>12:55</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -249,7 +262,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>13:35</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -262,7 +275,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>14:05</StartTime>
+    <StartTime>14:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -275,7 +288,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>14:40</StartTime>
+    <StartTime>14:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -288,7 +301,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>15:10</StartTime>
+    <StartTime>15:20</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -301,7 +314,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>15:50</StartTime>
+    <StartTime>16:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -314,7 +327,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>16:30</StartTime>
+    <StartTime>16:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -340,7 +353,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>19:55</StartTime>
+    <StartTime>19:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -353,7 +366,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>20:45</StartTime>
+    <StartTime>20:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -366,7 +379,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>22:05</StartTime>
+    <StartTime>21:55</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -379,7 +392,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>00:10</StartTime>
+    <StartTime>00:05</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -392,7 +405,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>00:45</StartTime>
+    <StartTime>00:40</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -405,7 +418,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>01:35</StartTime>
+    <StartTime>01:25</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
@@ -418,7 +431,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -431,7 +444,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:05</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -444,7 +457,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>09:30</StartTime>
+    <StartTime>09:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -457,7 +470,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>10:30</StartTime>
+    <StartTime>10:20</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Norge (k)</EpisodeTitle>
@@ -470,7 +483,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>11:00</StartTime>
+    <StartTime>10:45</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Norge (m)</EpisodeTitle>
@@ -483,7 +496,20 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>11:25</StartTime>
+    <StartTime>11:10</StartTime>
+    <PrimaryGenre>3x3 basketball</PrimaryGenre>
+    <Title>3x3 Nordic Cup</Title>
+    <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14188-ba84464c-ec48-46af-86f0-0d95e1b78984.jpg?temp_url_sig=589cbce7d0f389dec8b32afc2301434a754d5bd4&amp;temp_url_expires=4939457305</StillSceneUrl>
+    <ShortDescription>Herrernes bronzekamp ved 3x3 Nordic Cup i Brøndby.</ShortDescription>
+    <LongDescription>Danmark møder Norge i Herrernes bronzekamp om tredjepladsen ved basketturneringen 3x3 Nordic Cup, som afvikles ved Idrættens Hus i Brøndby. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>13/01/2027</Date>
+    <StartTime>11:40</StartTime>
     <PrimaryGenre>Dans</PrimaryGenre>
     <Title>Cph Open</Title>
     <EpisodeTitle>DM-finaler i hip hop, battle og showdance</EpisodeTitle>
@@ -496,7 +522,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>12:00</StartTime>
+    <StartTime>12:15</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -509,7 +535,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>12:40</StartTime>
+    <StartTime>12:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -522,7 +548,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>13:35</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -535,7 +561,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>14:50</StartTime>
+    <StartTime>15:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -548,7 +574,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>16:00</StartTime>
+    <StartTime>16:05</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -561,7 +587,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>17:35</StartTime>
+    <StartTime>17:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -574,7 +600,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>18:05</StartTime>
+    <StartTime>18:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -587,7 +613,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>18:40</StartTime>
+    <StartTime>18:45</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -613,7 +639,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>23:05</StartTime>
+    <StartTime>23:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -626,7 +652,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>01:25</StartTime>
+    <StartTime>01:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -639,7 +665,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>01:55</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -652,7 +678,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:00</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -665,7 +691,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>08:50</StartTime>
+    <StartTime>08:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -678,7 +704,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>09:15</StartTime>
+    <StartTime>09:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -691,7 +717,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>10:00</StartTime>
+    <StartTime>09:45</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -704,7 +730,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>10:40</StartTime>
+    <StartTime>10:20</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -717,7 +743,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>11:15</StartTime>
+    <StartTime>10:55</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -730,7 +756,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>13:20</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -743,7 +769,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>15:30</StartTime>
+    <StartTime>15:10</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -756,7 +782,20 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>16:10</StartTime>
+    <StartTime>15:45</StartTime>
+    <PrimaryGenre>3x3 basketball</PrimaryGenre>
+    <Title>3x3 Nordic Cup</Title>
+    <EpisodeTitle>Danmark-Finland (m)</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14188-ba84464c-ec48-46af-86f0-0d95e1b78984.jpg?temp_url_sig=589cbce7d0f389dec8b32afc2301434a754d5bd4&amp;temp_url_expires=4939457305</StillSceneUrl>
+    <ShortDescription>Gruppekamp ved 3x3-turneringen Nordic Cup i Brøndby.</ShortDescription>
+    <LongDescription>Herrelandsholdene fra Danmark og Finland mødes i gruppespillet ved basketturneringen 3x3 Nordic Cup, som afvikles ved Idrættens Hus i Brøndby. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>14/01/2027</Date>
+    <StartTime>16:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -795,7 +834,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>21:15</StartTime>
+    <StartTime>21:10</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Danish Fight Night</Title>
     <EpisodeTitle>Professionelt boksestævne</EpisodeTitle>
@@ -808,7 +847,20 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>00:20</StartTime>
+    <StartTime>00:00</StartTime>
+    <PrimaryGenre>Gokart</PrimaryGenre>
+    <Title>Swedish Rental Kart Championship</Title>
+    <EpisodeTitle>Sæsonfinale 2026</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13111-cb1ece88-648f-4b50-9ccb-959ae18d7c88.jpg?temp_url_sig=157a38314effaad6d35ed21bc22be040cf170f53&amp;temp_url_expires=4927868635</StillSceneUrl>
+    <ShortDescription>Reportage fra sæsonfinalen i Swedish Rental Kart Championship.</ShortDescription>
+    <LongDescription>Racehall Stockholm danner ramme om sæsonfinalen i Swedish Rental Kart Championship, hvor der også er mange danske kørere på deltagerlisten. Reporter: Jørn Husum.</LongDescription>
+  </Event>
+  <Event>
+    <Date>15/01/2027</Date>
+    <StartTime>00:25</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -821,7 +873,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>00:50</StartTime>
+    <StartTime>01:00</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -834,20 +886,20 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>01:30</StartTime>
-    <PrimaryGenre>3x3 basketball</PrimaryGenre>
-    <Title>3x3 Nordic Cup</Title>
-    <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
+    <StartTime>01:35</StartTime>
+    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
+    <Title>DM i disc golf</Title>
+    <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14188-ba84464c-ec48-46af-86f0-0d95e1b78984.jpg?temp_url_sig=589cbce7d0f389dec8b32afc2301434a754d5bd4&amp;temp_url_expires=4939457305</StillSceneUrl>
-    <ShortDescription>Herrernes bronzekamp ved 3x3 Nordic Cup i Brøndby.</ShortDescription>
-    <LongDescription>Danmark møder Norge i Herrernes bronzekamp om tredjepladsen ved basketturneringen 3x3 Nordic Cup, som afvikles ved Idrættens Hus i Brøndby. Kommentator: Peter Jørgensen.</LongDescription>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14622-995479ae-0e65-4890-97d9-028198aedc26.jpg?temp_url_sig=614072b6f147bf9df602e353b0f06a11e000a77f&amp;temp_url_expires=4945418567</StillSceneUrl>
+    <ShortDescription>Reportage fra årets individuelle DM i disc golf for PRO-spillere.</ShortDescription>
+    <LongDescription>Vi var med, da årets individuelle DM i disc golf for PRO-spillere blev afviklet i Valbyparken den sidste weekend i september med nogle af Danmarks absolut bedste disc-kastere. Stævnet er sanktioneret som en A-event - det næsthøjeste niveau under det internationale forbund PDGA. Reporter: Jørn Husum.</LongDescription>
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>02:15</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -860,7 +912,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
@@ -873,7 +925,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>08:05</StartTime>
+    <StartTime>08:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -886,7 +938,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>09:05</StartTime>
+    <StartTime>09:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
@@ -925,7 +977,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>13:00</StartTime>
+    <StartTime>12:55</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -938,7 +990,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>15:25</StartTime>
+    <StartTime>15:10</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Estland-Sverige (m)</EpisodeTitle>
@@ -951,7 +1003,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>16:00</StartTime>
+    <StartTime>15:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -964,7 +1016,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>17:00</StartTime>
+    <StartTime>16:45</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BK Vejen-BC Copenhagen</EpisodeTitle>
@@ -977,7 +1029,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>19:20</StartTime>
+    <StartTime>19:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -990,7 +1042,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>19:50</StartTime>
+    <StartTime>19:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -1003,7 +1055,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>20:25</StartTime>
+    <StartTime>20:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -1016,7 +1068,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>20:55</StartTime>
+    <StartTime>20:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -1029,7 +1081,20 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>21:40</StartTime>
+    <StartTime>21:15</StartTime>
+    <PrimaryGenre>Kajak</PrimaryGenre>
+    <Title>VM i kajakmaraton</Title>
+    <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
+    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
+    <LongDescription>Herrernes K2-løb med bl.a. danske Mads Brandt Pedersen, Philip Knudsen, Valdemar Jørgensen og Jonathan Dagnæs ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>15/01/2027</Date>
+    <StartTime>21:50</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Gala de Boxe record D'EOTTM</Title>
     <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
@@ -1042,7 +1107,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>22:25</StartTime>
+    <StartTime>22:40</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -1055,7 +1120,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>23:15</StartTime>
+    <StartTime>23:25</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -1068,7 +1133,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>01:25</StartTime>
+    <StartTime>01:30</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1081,7 +1146,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>02:00</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1094,7 +1159,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:00</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -1107,7 +1172,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>07:50</StartTime>
+    <StartTime>07:40</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1120,7 +1185,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>08:35</StartTime>
+    <StartTime>08:20</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -1133,7 +1198,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>10:40</StartTime>
+    <StartTime>10:25</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1146,7 +1211,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>11:20</StartTime>
+    <StartTime>11:00</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -1159,7 +1224,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>12:00</StartTime>
+    <StartTime>11:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -1172,7 +1237,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>14:05</StartTime>
+    <StartTime>13:40</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -1185,7 +1250,33 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>16:10</StartTime>
+    <StartTime>15:45</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem Holger Rune (The Viking) og Alexander Blockx (Blockxbuster) fra Belgien i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>16/01/2027</Date>
+    <StartTime>16:35</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>16/01/2027</Date>
+    <StartTime>17:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -1198,33 +1289,20 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>17:30</StartTime>
-    <PrimaryGenre>Triatlon</PrimaryGenre>
-    <Title>DATEV Challenge Roth</Title>
-    <EpisodeTitle>1. etape, svømning</EpisodeTitle>
-    <Season>2026</Season>
+    <StartTime>18:45</StartTime>
+    <PrimaryGenre>Boksning</PrimaryGenre>
+    <Title>Future Fight Night</Title>
+    <EpisodeTitle>Amatørboksestævne fra Gilleleje Hallen</EpisodeTitle>
+    <Season/>
     <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13754-5dd795c9-57b0-4ff1-9f96-d5886413646e.jpg?temp_url_sig=d3c86082af7c63a50c7836cc3f4cae3d526b42b0&amp;temp_url_expires=4938657393</StillSceneUrl>
-    <ShortDescription>Verdens største langdistanceløb fra Roth i Sydtyskland.</ShortDescription>
-    <LongDescription>Danmark stiller med bl.a. Kristian Høgenhaug og flere andre stærke triatleter ved årets udgave af DATEV Challenge Roth, som starter med en 3,8 kilometers svømmetur i Main-Danube-kanalen, derefter 180 kilometers cykling i de bayerske alper og til slut et 42,2 kilometer langt maratonløb. Kommentatorer: Martin Kring og Ondrej Kralik.</LongDescription>
+    <Status>Live</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-10852-ca98c60d-3d59-41b2-969a-cd2c332903bf.png?temp_url_sig=cb1fdb1c4a1b951f39effa60f01d919b33213d6c&amp;temp_url_expires=4893132254</StillSceneUrl>
+    <ShortDescription>Stort boksestævne i Gilleleje med både danske og udenlandske fightere.</ShortDescription>
+    <LongDescription>Fjerde udgave af det traditionsrige boksestævne Future Fight Night byder på hele 12 opgør mellem lokale Gilleleje-talenter, landsholdsprofiler og boksere fra bl.a. Grønland og Sverige. Kommentatorer: Peter Jørgensen og TBA.</LongDescription>
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>18:30</StartTime>
-    <PrimaryGenre>Roning</PrimaryGenre>
-    <Title>VM i roning</Title>
-    <EpisodeTitle>Finaler fra Amsterdam</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14220-4ab0fb92-2ec2-4352-b445-0aff4c96a418.jpg?temp_url_sig=568c7994417805161326575303ee5cee7e759827&amp;temp_url_expires=4940300540</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i roning fra Amsterdam i Holland.</ShortDescription>
-    <LongDescription>VM i roning afvikles på den store Bosbaan-sø i Amsterdam, hvor landshold fra hele verden dyster i 12 forskellige discipliner - seks for mænd og seks for kvinder. Danmark stiller som altid med et stærkt hold på både kvinde- og herresiden, og vi følger bl.a. de danske roere i kampen om medaljer. Kommentatorer: Peter Jørgensen og Frederik Juel Hansen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>16/01/2027</Date>
-    <StartTime>20:35</StartTime>
+    <StartTime>22:55</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BK Vejen-BC Copenhagen</EpisodeTitle>
@@ -1236,8 +1314,8 @@
     <LongDescription>Vejen Idrætscenter danner rammen om ugens tv-kamp i Basketligaen, hvor BK Vejen får besøg af BC Copenhagen. Kommentatorer: Peter Jørgensen og Simon Falden.</LongDescription>
   </Event>
   <Event>
-    <Date>16/01/2027</Date>
-    <StartTime>22:55</StartTime>
+    <Date>17/01/2027</Date>
+    <StartTime>01:10</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -1247,19 +1325,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14371-95cf6cce-6ae7-4ee9-b8bb-e6189caf4f2d.jpg?temp_url_sig=7cd6191d2e39d327f3805492d9ccdc001e29f782&amp;temp_url_expires=4952746961</StillSceneUrl>
     <ShortDescription>Jonas Kvist Jepsen og Thomas Døssing stiller skarpt på Basketligaen.</ShortDescription>
     <LongDescription>I magasinet Overtime vender Jonas Kvist Jepsen og Thomas Døssing de største og vigtigste historier fra Basketligaen og gør status på sæsonen indtil videre.</LongDescription>
-  </Event>
-  <Event>
-    <Date>16/01/2027</Date>
-    <StartTime>23:55</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>EM-kvalifikation for kvinder</Title>
-    <EpisodeTitle>Danmark-Tyskland</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-11177-b19ee576-c8ee-4aa9-ba29-cac2e375546c.jpg?temp_url_sig=88592577def79fbf9c5a1f5de552e9bc31c84360&amp;temp_url_expires=4927792219</StillSceneUrl>
-    <ShortDescription>Anden kvalifikationsrunde til EuroBasket 2027.</ShortDescription>
-    <LongDescription>Det danske kvindelandshold i basketball møder på hjemmebane Tyskland i den anden af seks gruppekampe i kvalifikationen til EM-slutrunden i 2027. Kampen spilles i Gentofte Sportspark og kommenteres af Martin Kring og Gritt Ryder.</LongDescription>
   </Event>
   <Event>
     <Date>17/01/2027</Date>
@@ -1276,7 +1341,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Frankrig-Polen</EpisodeTitle>
@@ -1289,85 +1354,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>09:30</StartTime>
-    <PrimaryGenre>Gokart</PrimaryGenre>
-    <Title>Dansk Gokart Cup</Title>
-    <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13219-de558a6a-db83-4f9c-a02e-45e787163556.jpg?temp_url_sig=3625a05ef8ce6ae5741a5964f22fe825e2bc19bd&amp;temp_url_expires=4930637961</StillSceneUrl>
-    <ShortDescription>Reportage fra årets DM-finale i indendørs gokart.</ShortDescription>
-    <LongDescription>Danmarks hurtigste gokartkørere kæmpede d. 1. november om DM-titlerne ved sæsonens sidste afdeling af Dansk Gokart Cup - danmarksmesterskaberne i indendørs gokart - som fandt sted hos Racehall København i Taastrup. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>10:10</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>Basketligaen</Title>
-    <EpisodeTitle>BK Vejen-BC Copenhagen</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14404-a3f7d584-1705-4677-a144-7d26db86f954.jpg?temp_url_sig=cb51d95dc71cc870cd644a397a789e777f9dd7fe&amp;temp_url_expires=4943688350</StillSceneUrl>
-    <ShortDescription>BK Vejen møder BC Copenhagen i Basketligaen.</ShortDescription>
-    <LongDescription>Vejen Idrætscenter danner rammen om ugens tv-kamp i Basketligaen, hvor BK Vejen får besøg af BC Copenhagen. Kommentatorer: Peter Jørgensen og Simon Falden.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>12:30</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajakmaraton</Title>
-    <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
-    <LongDescription>Herrernes K2-løb med bl.a. danske Mads Brandt Pedersen, Philip Knudsen, Valdemar Jørgensen og Jonathan Dagnæs ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>13:10</StartTime>
-    <PrimaryGenre>Padel</PrimaryGenre>
-    <Title>Fodboldspillernes DM</Title>
-    <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14718-7a75af47-d59b-442a-864b-ed5743793531.jpg?temp_url_sig=4e35a60a345f0fe93582e159107a558b3cee2b75&amp;temp_url_expires=4952745631</StillSceneUrl>
-    <ShortDescription>Danmarksmesterskabet i padel for tidligere fodboldspillere.</ShortDescription>
-    <LongDescription>Vejle Padelcenter dannede d. 6. oktober rammen om tredje udgave af Fodboldspillernes DM i Padel, hvor tidligere professionelle spillere, som har lagt støvlerne på hylden, greb padelketsjerne til fordel for Børnecancerfonden. Reporter: Thomas Sønnichsen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>13:45</StartTime>
-    <PrimaryGenre>Futsal</PrimaryGenre>
-    <Title>VM-kvalifikation</Title>
-    <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13153-78116012-5d20-4abc-b4c5-e98bef03bbe3.jpg?temp_url_sig=fb44f69c6e4fa394334ba49d4ab0684a1ea1087b&amp;temp_url_expires=4929688691</StillSceneUrl>
-    <ShortDescription>Anden kvalifikationsrunde til futsal-VM i 2028.</ShortDescription>
-    <LongDescription>I den næstsidste af fire kampe i anden kvalifikationsrunde til futsal-VM i 2028 tager Danmark imod Portugal til returkamp på hjemmebane i Sydjysk Sparekasse Skansen i Sønderborg. Kommentatorer: Mads Knudsen og Dennis Skipper.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>16:05</StartTime>
-    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
-    <Title>DM i disc golf</Title>
-    <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14622-995479ae-0e65-4890-97d9-028198aedc26.jpg?temp_url_sig=614072b6f147bf9df602e353b0f06a11e000a77f&amp;temp_url_expires=4945418567</StillSceneUrl>
-    <ShortDescription>Reportage fra årets individuelle DM i disc golf for PRO-spillere.</ShortDescription>
-    <LongDescription>Vi var med, da årets individuelle DM i disc golf for PRO-spillere blev afviklet i Valbyparken den sidste weekend i september med nogle af Danmarks absolut bedste disc-kastere. Stævnet er sanktioneret som en A-event - det næsthøjeste niveau under det internationale forbund PDGA. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>16:45</StartTime>
+    <StartTime>09:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -1380,20 +1367,72 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>17:45</StartTime>
-    <PrimaryGenre>Squash</PrimaryGenre>
-    <Title>Odense Open 2026</Title>
-    <EpisodeTitle>Reportage fra Odense Squash Club</EpisodeTitle>
-    <Season>2026</Season>
+    <StartTime>10:35</StartTime>
+    <PrimaryGenre>Basketball</PrimaryGenre>
+    <Title>Basketligaen</Title>
+    <EpisodeTitle>BK Vejen-BC Copenhagen</EpisodeTitle>
+    <Season>2026-27</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13110-cb846f4f-eb45-48fe-b8b3-985b9f130041.jpg?temp_url_sig=5751d48b4bbb1393c0400b6838c8b90ddd40e74f&amp;temp_url_expires=4927863305</StillSceneUrl>
-    <ShortDescription>Reportage fra den internationale PSA-turnering Odense Open.</ShortDescription>
-    <LongDescription>Reportage fra finaledagen ved den store internationale PSA Squash Tour-turnering Odense Open, som fandt sted d. 3. til 7. marts i Odense Squash Club med over 200 deltagere fra 18 forskellige lande. Reporter: Jørn Husum.</LongDescription>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14404-a3f7d584-1705-4677-a144-7d26db86f954.jpg?temp_url_sig=cb51d95dc71cc870cd644a397a789e777f9dd7fe&amp;temp_url_expires=4943688350</StillSceneUrl>
+    <ShortDescription>BK Vejen møder BC Copenhagen i Basketligaen.</ShortDescription>
+    <LongDescription>Vejen Idrætscenter danner rammen om ugens tv-kamp i Basketligaen, hvor BK Vejen får besøg af BC Copenhagen. Kommentatorer: Peter Jørgensen og Simon Falden.</LongDescription>
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>18:25</StartTime>
+    <StartTime>12:50</StartTime>
+    <PrimaryGenre>Kajak</PrimaryGenre>
+    <Title>VM i kajakmaraton</Title>
+    <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
+    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
+    <LongDescription>Herrernes K2-løb med bl.a. danske Mads Brandt Pedersen, Philip Knudsen, Valdemar Jørgensen og Jonathan Dagnæs ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>17/01/2027</Date>
+    <StartTime>13:30</StartTime>
+    <PrimaryGenre>Padel</PrimaryGenre>
+    <Title>Fodboldspillernes DM</Title>
+    <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14718-7a75af47-d59b-442a-864b-ed5743793531.jpg?temp_url_sig=4e35a60a345f0fe93582e159107a558b3cee2b75&amp;temp_url_expires=4952745631</StillSceneUrl>
+    <ShortDescription>Danmarksmesterskabet i padel for tidligere fodboldspillere.</ShortDescription>
+    <LongDescription>Vejle Padelcenter dannede d. 6. oktober rammen om tredje udgave af Fodboldspillernes DM i Padel, hvor tidligere professionelle spillere, som har lagt støvlerne på hylden, greb padelketsjerne til fordel for Børnecancerfonden. Reporter: Thomas Sønnichsen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>17/01/2027</Date>
+    <StartTime>14:05</StartTime>
+    <PrimaryGenre>Futsal</PrimaryGenre>
+    <Title>VM-kvalifikation</Title>
+    <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
+    <Season>2026-27</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13153-78116012-5d20-4abc-b4c5-e98bef03bbe3.jpg?temp_url_sig=fb44f69c6e4fa394334ba49d4ab0684a1ea1087b&amp;temp_url_expires=4929688691</StillSceneUrl>
+    <ShortDescription>Anden kvalifikationsrunde til futsal-VM i 2028.</ShortDescription>
+    <LongDescription>I den næstsidste af fire kampe i anden kvalifikationsrunde til futsal-VM i 2028 tager Danmark imod Portugal til returkamp på hjemmebane i Sydjysk Sparekasse Skansen i Sønderborg. Kommentatorer: Mads Knudsen og Dennis Skipper.</LongDescription>
+  </Event>
+  <Event>
+    <Date>17/01/2027</Date>
+    <StartTime>16:20</StartTime>
+    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
+    <Title>DM i disc golf</Title>
+    <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14622-995479ae-0e65-4890-97d9-028198aedc26.jpg?temp_url_sig=614072b6f147bf9df602e353b0f06a11e000a77f&amp;temp_url_expires=4945418567</StillSceneUrl>
+    <ShortDescription>Reportage fra årets individuelle DM i disc golf for PRO-spillere.</ShortDescription>
+    <LongDescription>Vi var med, da årets individuelle DM i disc golf for PRO-spillere blev afviklet i Valbyparken den sidste weekend i september med nogle af Danmarks absolut bedste disc-kastere. Stævnet er sanktioneret som en A-event - det næsthøjeste niveau under det internationale forbund PDGA. Reporter: Jørn Husum.</LongDescription>
+  </Event>
+  <Event>
+    <Date>17/01/2027</Date>
+    <StartTime>17:00</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -1406,33 +1445,20 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>19:05</StartTime>
+    <StartTime>17:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Tallon Griekspoor-Alexander Blockx</EpisodeTitle>
+    <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Placeringskamp ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Placeringskamp mellem hollandske Tallon Griekspoor og belgiske Alexander Blockx i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem Holger Rune (The Viking) og Alexander Blockx (Blockxbuster) fra Belgien i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>19:55</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/01/2027</Date>
-    <StartTime>20:45</StartTime>
+    <StartTime>18:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -1445,33 +1471,20 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>22:05</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Andrey Rublev-Leo Borg</EpisodeTitle>
-    <Season>2026</Season>
+    <StartTime>19:45</StartTime>
+    <PrimaryGenre>Boksning</PrimaryGenre>
+    <Title>Future Fight Night</Title>
+    <EpisodeTitle>Amatørboksestævne fra Gilleleje Hallen</EpisodeTitle>
+    <Season/>
     <EpisodeNo/>
     <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Placeringskamp ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Placeringskamp mellem Andrey Rublev fra Rusland og svenske Leo Borg i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-10852-ca98c60d-3d59-41b2-969a-cd2c332903bf.png?temp_url_sig=cb1fdb1c4a1b951f39effa60f01d919b33213d6c&amp;temp_url_expires=4893132254</StillSceneUrl>
+    <ShortDescription>Stort boksestævne i Gilleleje med både danske og udenlandske fightere.</ShortDescription>
+    <LongDescription>Fjerde udgave af det traditionsrige boksestævne Future Fight Night byder på hele 12 opgør mellem lokale Gilleleje-talenter, landsholdsprofiler og boksere fra bl.a. Grønland og Sverige. Kommentatorer: Peter Jørgensen og TBA.</LongDescription>
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>22:50</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Finale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Brandon Nakashima (The Blade) fra USA møder franske Ugo Humbert (The Commander) i finalen ved sæsonens sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>18/01/2027</Date>
-    <StartTime>00:00</StartTime>
+    <StartTime>23:50</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -1484,7 +1497,7 @@
   </Event>
   <Event>
     <Date>18/01/2027</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>01:55</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
