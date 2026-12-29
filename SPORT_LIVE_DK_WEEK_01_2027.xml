@@ -562,58 +562,6 @@
   <Event>
     <Date>06/01/2027</Date>
     <StartTime>13:15</StartTime>
-    <PrimaryGenre>3x3 basketball</PrimaryGenre>
-    <Title>3x3 Nordic Cup</Title>
-    <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14188-ba84464c-ec48-46af-86f0-0d95e1b78984.jpg?temp_url_sig=589cbce7d0f389dec8b32afc2301434a754d5bd4&amp;temp_url_expires=4939457305</StillSceneUrl>
-    <ShortDescription>Herrernes anden semifinale ved 3x3 Nordic Cup i Brøndby.</ShortDescription>
-    <LongDescription>Danmark møder Sverige i herrernes anden semifinalekamp ved basketturneringen 3x3 Nordic Cup, som afvikles ved Idrættens Hus i Brøndby. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>06/01/2027</Date>
-    <StartTime>13:45</StartTime>
-    <PrimaryGenre>3x3 basketball</PrimaryGenre>
-    <Title>3x3 Nordic Cup</Title>
-    <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14188-ba84464c-ec48-46af-86f0-0d95e1b78984.jpg?temp_url_sig=589cbce7d0f389dec8b32afc2301434a754d5bd4&amp;temp_url_expires=4939457305</StillSceneUrl>
-    <ShortDescription>Herrernes bronzekamp ved 3x3 Nordic Cup i Brøndby.</ShortDescription>
-    <LongDescription>Danmark møder Norge i Herrernes bronzekamp om tredjepladsen ved basketturneringen 3x3 Nordic Cup, som afvikles ved Idrættens Hus i Brøndby. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>06/01/2027</Date>
-    <StartTime>14:20</StartTime>
-    <PrimaryGenre>3x3 basketball</PrimaryGenre>
-    <Title>3x3 Nordic Cup</Title>
-    <EpisodeTitle>Estland-Sverige (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14188-ba84464c-ec48-46af-86f0-0d95e1b78984.jpg?temp_url_sig=589cbce7d0f389dec8b32afc2301434a754d5bd4&amp;temp_url_expires=4939457305</StillSceneUrl>
-    <ShortDescription>Herrernes finale ved 3x3 Nordic Cup i Brøndby.</ShortDescription>
-    <LongDescription>Estland møder Sverige i herrernes finalekamp ved basketturneringen 3x3 Nordic Cup, som afvikles ved Idrættens Hus i Brøndby. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>06/01/2027</Date>
-    <StartTime>14:55</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>FIBA Europe Cup</Title>
-    <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
-    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
-  </Event>
-  <Event>
-    <Date>06/01/2027</Date>
-    <StartTime>16:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -626,7 +574,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>17:55</StartTime>
+    <StartTime>14:15</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -639,7 +587,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>18:30</StartTime>
+    <StartTime>14:50</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -652,7 +600,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>19:10</StartTime>
+    <StartTime>15:30</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Semifinaler fra Amsterdam</EpisodeTitle>
@@ -665,7 +613,33 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>19:45</StartTime>
+    <StartTime>16:05</StartTime>
+    <PrimaryGenre>Basketball</PrimaryGenre>
+    <Title>FIBA Europe Cup</Title>
+    <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
+    <Season>2026-27</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
+    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
+    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
+  </Event>
+  <Event>
+    <Date>06/01/2027</Date>
+    <StartTime>18:10</StartTime>
+    <PrimaryGenre>Basketball</PrimaryGenre>
+    <Title>FIBA Europe Cup</Title>
+    <EpisodeTitle>Bakken Bears-King Szczecin</EpisodeTitle>
+    <Season>2026-27</Season>
+    <EpisodeNo/>
+    <Status>Live</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
+    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
+    <LongDescription>I anden runde af gruppespillet i FIBA Europe Cup møder Bakken Bears på hjemmebane polske King Wilki Morskie Szczecin. Kampen spilles i Vejlby-Risskov Hallen i Aarhus.</LongDescription>
+  </Event>
+  <Event>
+    <Date>06/01/2027</Date>
+    <StartTime>20:30</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -678,7 +652,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>21:40</StartTime>
+    <StartTime>22:25</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -690,21 +664,21 @@
     <LongDescription>I den næstsidste af fire kampe i anden kvalifikationsrunde til futsal-VM i 2028 tager Danmark imod Portugal til returkamp på hjemmebane i Sydjysk Sparekasse Skansen i Sønderborg. Kommentatorer: Mads Knudsen og Dennis Skipper.</LongDescription>
   </Event>
   <Event>
-    <Date>06/01/2027</Date>
-    <StartTime>23:55</StartTime>
-    <PrimaryGenre>Fodbold</PrimaryGenre>
-    <Title>Coppa Italia</Title>
-    <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
-    <Season>2026-27</Season>
+    <Date>07/01/2027</Date>
+    <StartTime>00:40</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
+    <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14322-d58df55f-47fa-4530-a82b-2e01eaea2fe4.jpg?temp_url_sig=fc7f0433c19b3c74560ac6207f8185785bde4ed5&amp;temp_url_expires=4942306257</StillSceneUrl>
-    <ShortDescription>1/8-finale i den italienske pokalturnering fra Stadio Renato Dall'Ara i Bologna.</ShortDescription>
-    <LongDescription>Bologna og danske Jens Odgaard tørner sammen med Palermo i 1/8-finalen i den italienske pokalturnering Coppa Italia. Kampen spilles på Stadio Renato Dall'Ara i Bologna og kommenteres af Martin Kring.</LongDescription>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
+    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
+    <LongDescription>Holger Rune møder Brandon Nakashima fra USA i den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -731,19 +705,6 @@
   <Event>
     <Date>07/01/2027</Date>
     <StartTime>09:25</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>FIBA Europe Cup</Title>
-    <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
-    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den næstsidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af BC Prievidza fra Slovakiet. Kampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Mads Knudsen og Jens Jensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/01/2027</Date>
-    <StartTime>11:30</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -756,7 +717,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>12:10</StartTime>
+    <StartTime>10:05</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -769,7 +730,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>12:45</StartTime>
+    <StartTime>10:40</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -782,7 +743,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>15:00</StartTime>
+    <StartTime>12:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -795,7 +756,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>15:40</StartTime>
+    <StartTime>13:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -808,7 +769,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>17:40</StartTime>
+    <StartTime>15:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -821,7 +782,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>18:20</StartTime>
+    <StartTime>16:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -834,7 +795,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>18:50</StartTime>
+    <StartTime>16:45</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -847,7 +808,20 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>19:25</StartTime>
+    <StartTime>17:20</StartTime>
+    <PrimaryGenre>Kajak</PrimaryGenre>
+    <Title>VM i kajakmaraton</Title>
+    <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
+    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
+    <LongDescription>Herrernes K2-løb med bl.a. danske Mads Brandt Pedersen, Philip Knudsen, Valdemar Jørgensen og Jonathan Dagnæs ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>07/01/2027</Date>
+    <StartTime>18:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -860,7 +834,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>20:15</StartTime>
+    <StartTime>18:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -873,33 +847,20 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>21:30</StartTime>
-    <PrimaryGenre>Bordtennis</PrimaryGenre>
-    <Title>WTT Finals Hong Kong</Title>
-    <EpisodeTitle>Hugo Calderano-Shunsuke Togami</EpisodeTitle>
-    <Season>2026</Season>
+    <StartTime>20:05</StartTime>
+    <PrimaryGenre>Basketball</PrimaryGenre>
+    <Title>FIBA Europe Cup</Title>
+    <EpisodeTitle>Bakken Bears-King Szczecin</EpisodeTitle>
+    <Season>2026-27</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-15090-0f69c151-4afa-42bb-a892-6c9f7e34655f.jpg?temp_url_sig=3eeab13eaf4fc0f0c66b76d654362c786122c3f5&amp;temp_url_expires=4950849375</StillSceneUrl>
-    <ShortDescription>Herrernes finalekamp ved WTT Finals Hong Kong.</ShortDescription>
-    <LongDescription>Herrernes finale mellem brasilianske Hugo Calderano og japanske Shunsuke Togami ved det store finalestævne WTT Finals Hong Kong, hvor kun verdens absolut bedste bordtennisspillere deltager. Kampen afvikles i Kai Tak Arena i Kowloon City og kommenteres af Mads Knudsen.</LongDescription>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
+    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
+    <LongDescription>I anden runde af gruppespillet i FIBA Europe Cup møder Bakken Bears på hjemmebane polske King Wilki Morskie Szczecin. Kampen spilles i Vejlby-Risskov Hallen i Aarhus.</LongDescription>
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>22:40</StartTime>
-    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
-    <Title>Årets sportspræstation på SPORT LIVE</Title>
-    <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14831-c6eb6764-e622-4f7c-a90f-a90a3ea4529e.jpg?temp_url_sig=ffb43ec415ef8e42389c1e9b12ef200ec41ff3db&amp;temp_url_expires=4950863693</StillSceneUrl>
-    <ShortDescription>Hvem leverede den største præstation på SPORT LIVE i det forgangne år?</ShortDescription>
-    <LongDescription>I denne årskavalkade giver vi vores bud på de 12 mest betydningsfulde danske sportspræstationer på SPORT LIVE i 2026 inden for bl.a. basketball, fodbold, futsal, boksning og bordtennis - og nu er det op til seerne at afgøre, hvilken der skal kåres som årets absolut største præstation. Vært: Jonas Kvist Jepsen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/01/2027</Date>
-    <StartTime>23:40</StartTime>
+    <StartTime>22:25</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Semifinaler fra Amsterdam</EpisodeTitle>
@@ -911,8 +872,8 @@
     <LongDescription>VM i roning afvikles på den store Bosbaan-sø i Amsterdam, hvor landshold fra hele verden dyster i 12 forskellige discipliner - seks for mænd og seks for kvinder. Danmark stiller som altid med et stærkt hold på både kvinde- og herresiden, og vi følger bl.a. de danske roere i kampen om medaljer. Kommentatorer: Thomas Sønnichsen og Frederik Juel Hansen.</LongDescription>
   </Event>
   <Event>
-    <Date>08/01/2027</Date>
-    <StartTime>00:15</StartTime>
+    <Date>07/01/2027</Date>
+    <StartTime>23:00</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Finaler fra Amsterdam</EpisodeTitle>
@@ -925,7 +886,20 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>01:05</StartTime>
+    <PrimaryGenre>Bordtennis</PrimaryGenre>
+    <Title>WTT Finals Hong Kong</Title>
+    <EpisodeTitle>Hugo Calderano-Shunsuke Togami</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-15090-0f69c151-4afa-42bb-a892-6c9f7e34655f.jpg?temp_url_sig=3eeab13eaf4fc0f0c66b76d654362c786122c3f5&amp;temp_url_expires=4950849375</StillSceneUrl>
+    <ShortDescription>Herrernes finalekamp ved WTT Finals Hong Kong.</ShortDescription>
+    <LongDescription>Herrernes finale mellem brasilianske Hugo Calderano og japanske Shunsuke Togami ved det store finalestævne WTT Finals Hong Kong, hvor kun verdens absolut bedste bordtennisspillere deltager. Kampen afvikles i Kai Tak Arena i Kowloon City og kommenteres af Mads Knudsen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>08/01/2027</Date>
+    <StartTime>02:10</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -938,20 +912,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>06:55</StartTime>
-    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
-    <Title>DM i disc golf</Title>
-    <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14622-995479ae-0e65-4890-97d9-028198aedc26.jpg?temp_url_sig=614072b6f147bf9df602e353b0f06a11e000a77f&amp;temp_url_expires=4945418567</StillSceneUrl>
-    <ShortDescription>Reportage fra årets individuelle DM i disc golf for PRO-spillere.</ShortDescription>
-    <LongDescription>Vi var med, da årets individuelle DM i disc golf for PRO-spillere blev afviklet i Valbyparken den sidste weekend i september med nogle af Danmarks absolut bedste disc-kastere. Stævnet er sanktioneret som en A-event - det næsthøjeste niveau under det internationale forbund PDGA. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>08/01/2027</Date>
-    <StartTime>07:35</StartTime>
+    <StartTime>07:20</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>CUPRA FIP Tour</Title>
     <EpisodeTitle>FIP Bronze Copenhagen, finaler</EpisodeTitle>
@@ -964,7 +925,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>12:45</StartTime>
+    <StartTime>12:30</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -977,7 +938,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>13:20</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -990,7 +951,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>14:10</StartTime>
+    <StartTime>13:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -1003,20 +964,20 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>15:25</StartTime>
+    <StartTime>15:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
-    <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
+    <EpisodeTitle>Bakken Bears-King Szczecin</EpisodeTitle>
     <Season>2026-27</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
     <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den sidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af tyrkiske Yukatel Denizli, som aarhusianerne slog 80-76 på udebane i november. Returkampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Jeppe Martinusen og Claus Grønlund.</LongDescription>
+    <LongDescription>I anden runde af gruppespillet i FIBA Europe Cup møder Bakken Bears på hjemmebane polske King Wilki Morskie Szczecin. Kampen spilles i Vejlby-Risskov Hallen i Aarhus.</LongDescription>
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>17:25</StartTime>
+    <StartTime>17:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -1315,20 +1276,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>07:10</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>FIBA Europe Cup</Title>
-    <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
-    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den næstsidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af BC Prievidza fra Slovakiet. Kampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Mads Knudsen og Jens Jensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>10/01/2027</Date>
-    <StartTime>09:15</StartTime>
+    <StartTime>07:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -1341,7 +1289,20 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>11:20</StartTime>
+    <StartTime>09:05</StartTime>
+    <PrimaryGenre>Basketball</PrimaryGenre>
+    <Title>FIBA Europe Cup</Title>
+    <EpisodeTitle>Bakken Bears-King Szczecin</EpisodeTitle>
+    <Season>2026-27</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
+    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
+    <LongDescription>I anden runde af gruppespillet i FIBA Europe Cup møder Bakken Bears på hjemmebane polske King Wilki Morskie Szczecin. Kampen spilles i Vejlby-Risskov Hallen i Aarhus.</LongDescription>
+  </Event>
+  <Event>
+    <Date>10/01/2027</Date>
+    <StartTime>11:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -1380,7 +1341,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:20</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -1393,7 +1354,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>15:55</StartTime>
+    <StartTime>16:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -1406,7 +1367,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>16:45</StartTime>
+    <StartTime>16:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -1445,7 +1406,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>19:55</StartTime>
+    <StartTime>20:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -1458,7 +1419,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>22:10</StartTime>
+    <StartTime>22:15</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
@@ -1497,7 +1458,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>00:50</StartTime>
+    <StartTime>00:55</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -1510,7 +1471,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>01:25</StartTime>
+    <StartTime>01:30</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -1523,7 +1484,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>02:00</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
